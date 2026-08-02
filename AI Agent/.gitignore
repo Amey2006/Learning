@@ -1,0 +1,8 @@
+venv
+./venv
+venv/
+__pycache__
+_pycache_
+./__pycache__
+/__pycache__
+

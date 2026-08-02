@@ -1,1 +1,6 @@
 **/env/
+**/venv/
+RAG/*.txt
+RAG/Resume.pdf
+AI Agent/__pycache__
+.vscode

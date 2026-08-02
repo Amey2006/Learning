@@ -1,0 +1,7 @@
+Python is a high-level programming language.
+
+LangChain is a framework for developing applications powered by language models.
+
+Ollama allows language models to run locally on a computer.
+
+ChromaDB is a vector database commonly used for storing and searching embeddings.
